@@ -1,0 +1,21 @@
+{
+  "development": {
+    "username": "DB_USERNAME",
+    "password": "DB_PASSWORD",
+    "database": "DB_DATABASE",
+    "host": "DB_HOST",
+    "port": 18720,
+    "dialect": "mysql",
+    "use_env_variable": "DATABASE_URL"
+  },
+  "production": {
+    "dialect": "mysql",
+    "use_env_variable": "DATABASE_URL",
+    "dialectOptions": {
+      "ssl": {
+        "require": true,
+        "rejectUnauthorized": false
+      }
+    }
+  }
+}
